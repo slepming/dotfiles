@@ -11,7 +11,7 @@ keymap.set("n", "<s-tab>", ":tabprev<Return>", opts())
 
 -- Navigation / UI
 keymap.set("n", "<leader>a", ":AerialToggle<Return>", opts({ desc = "Aerial outline" }))
-keymap.set("n", "<leader>e", "<Cmd>Explore<CR>", opts({ desc = "File explorer" }))
+keymap.set("n", "<leader>e", "<Cmd>Oil<CR>", opts({ desc = "File explorer" }))
 keymap.set("n", "<leader><leader>", "<Cmd>lua FzfLua.files()<CR>", opts({ desc = "Find files" }))
 keymap.set("n", "<leader>/", "<Cmd>FzfLua live_grep<CR>", opts({ desc = "Live grep" }))
 

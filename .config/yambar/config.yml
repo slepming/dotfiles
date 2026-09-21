@@ -3,7 +3,7 @@ bar:
   location: top
   background: 00000077
 
-  font: HurmitNerdFontMono:pixelsize=15:weight=bold
+  font: BigBlueTermPlusNerdFont:pixelsize=15:weight=bold
 
   center:
     - clock:

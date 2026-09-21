@@ -22,8 +22,11 @@ vim.pack.add({
     { src = "https://github.com/ibhagwan/fzf-lua" },
     { src = "https://github.com/saghen/blink.cmp", version = vim.version.range("^1") },
     { src = "https://github.com/akinsho/toggleterm.nvim" },
-	{ src = "https://github.com/lewis6991/gitsigns.nvim" }
+    { src = "https://github.com/lewis6991/gitsigns.nvim" },
+    { src = "https://github.com/stevearc/oil.nvim" },
 })
+
+require("oil").setup()
 
 --- Clear solid backgrounds on sign/git highlight groups so transparent themes
 --- don't leave opaque slabs in the sign column.
@@ -266,10 +269,6 @@ require("mason-lspconfig").setup({
 -- =============================================================================
 -- ZIG
 -- =============================================================================
-vim.pack.add({
-	"https://codeberg.org/ziglang/zig.vim",
-})
-
 vim.g.zig_fmt_parse_errors = 0
 vim.g.zig_fmt_autosave = 0
 
