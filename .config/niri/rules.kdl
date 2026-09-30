@@ -14,22 +14,22 @@ window-rule {
     focus-ring {
         width 3
 
-        active-gradient from="#3a3a3a00" to="#ff0000" angle=45 relative-to="workspace-view" in="oklch longer hue"
+	active-gradient from="#3a3a3a00" to="#ff0000" angle=45 relative-to="workspace-view" in="oklch longer hue"
     }
 }
 
 window-rule {
     clip-to-geometry true
-	open-maximized true
+    open-maximized true
 }
 
 // WINDOW RULES
 
 window-rule {
-	match app-id="waterfox|firefox|chromium"
-	draw-border-with-background false
-	open-on-workspace "social"
-	block-out-from "screen-capture"
+    match app-id="waterfox|firefox|chromium"
+    draw-border-with-background false
+    open-on-workspace "social"
+    block-out-from "screen-capture"
     popups {
         // Matches the default libadwaita pop-up corner radius.
         geometry-corner-radius 9
@@ -41,62 +41,63 @@ window-rule {
 }
 
 window-rule {
-	match app-id="discord"
-	open-on-workspace "untitled"
-	block-out-from "screen-capture"
+    match app-id="discord"
+    open-on-workspace "untitled"
+    block-out-from "screen-capture"
 }
 
 window-rule {
-	match app-id=r#"obsidian"#
-	open-on-workspace "untitled"
-	block-out-from "screen-capture"
+    match app-id=r#"obsidian"#
+    open-on-workspace "untitled"
+    block-out-from "screen-capture"
 }
 
 window-rule {
-	match app-id="org.telegram.desktop"
-	draw-border-with-background false
-	open-on-workspace "social"
-	block-out-from "screen-capture"
+    match app-id="org.telegram.desktop"
+    draw-border-with-background false
+    open-on-workspace "social"
+    block-out-from "screen-capture"
 }
 
 window-rule {
-	match app-id="Throne"
-	open-on-workspace "access"
-	block-out-from "screen-capture"
+    match app-id="Throne"
+    open-on-workspace "access"
+    block-out-from "screen-capture"
 }
 
 window-rule {
-	match app-id="Alacritty|com.mitchellh.ghostty"
-	open-maximized false
-	background-effect {
-		blur true
-	}
+    match app-id="Alacritty|com.mitchellh.ghostty"
+    open-maximized false
+    background-effect {
+	blur true
+	xray true
+    }
 }
 
 window-rule {
-	match app-id="Alacritty-float"
-	open-maximized false
+    match app-id="Alacritty-float"
+    open-maximized false
     open-floating true
-	background-effect {
-		blur true
-	}
+    background-effect {
+	blur true
+    }
 }
 
 window-rule {
-	match app-id="dev.zed.Zed"
-	background-effect {
-		blur true
-	}
+    match app-id="dev.zed.Zed"
+    background-effect {
+	blur true
+    }
 }
 
 window-rule {
     match app-id="viewer"
-	open-maximized false
+    open-maximized false
     open-floating true
     baba-is-float true
     background-effect { 
-		blur true 
-		xray false
+	blur true 
+	xray false
     }
 }
 
@@ -107,24 +108,28 @@ window-rule {
     // - Flatpak Firefox (app-id is "org.mozilla.firefox")
     match app-id=r#"net.waterfox.waterfox$"# title="^Picture-in-Picture$"
     open-floating true
-	open-maximized false
+    open-maximized false
 }
 
 // LAYER RULES
 
 layer-rule {
-	match namespace="widget"
-	match at-startup=true
-	block-out-from "screen-capture"
+    match namespace="widget|panel"
+    match at-startup=true
+    block-out-from "screen-capture"
+    background-effect {
+      blur true
+      xray false
+    }
 }
 
 layer-rule {
-	match namespace="rofi"
-	match at-startup=true
-	block-out-from "screen-capture"
-	geometry-corner-radius 16
-	background-effect {
-	  blur true
-	  xray false
-	}
+    match namespace="rofi"
+    match at-startup=true
+    block-out-from "screen-capture"
+    geometry-corner-radius 16
+    background-effect {
+      blur true
+      xray false
+    }
 }
