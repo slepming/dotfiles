@@ -1,5 +1,5 @@
 font-family = "BigBlueTermPlus Nerd Font"
-background-opacity = 0.3
+background-opacity = 0.6
 background = #000000
 custom-shader = ~/.config/ghostty/shaders/cursor_blaze.glsl
 notify-on-command-finish = unfocused

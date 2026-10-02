@@ -69,8 +69,7 @@ window-rule {
     match app-id="Alacritty|com.mitchellh.ghostty"
     open-maximized false
     background-effect {
-	blur true
-	xray true
+		blur true
     }
 }
 
@@ -79,14 +78,15 @@ window-rule {
     open-maximized false
     open-floating true
     background-effect {
-	blur true
+		blur true
     }
 }
 
 window-rule {
     match app-id="dev.zed.Zed"
     background-effect {
-	blur true
+		blur true
+		xray false
     }
 }
 
@@ -96,8 +96,8 @@ window-rule {
     open-floating true
     baba-is-float true
     background-effect { 
-	blur true 
-	xray false
+		blur true 
+		xray false
     }
 }
 
