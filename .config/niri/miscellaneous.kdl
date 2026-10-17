@@ -1,6 +1,7 @@
 cursor {
     xcursor-theme "Bibata-Original-Classic"
     hide-when-typing
+    xcursor-size 36
 }
 
 blur {
