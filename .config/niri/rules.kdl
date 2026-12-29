@@ -26,7 +26,7 @@ window-rule {
 // WINDOW RULES
 
 window-rule {
-    match app-id="waterfox|firefox|chromium"
+    match app-id="waterfox|firefox|chromium|librewolf"
     draw-border-with-background false
     open-on-workspace "social"
     block-out-from "screen-capture"
@@ -114,7 +114,7 @@ window-rule {
 // LAYER RULES
 
 layer-rule {
-    match namespace="widget|panel"
+    match namespace="widget"
     match at-startup=true
     block-out-from "screen-capture"
     background-effect {

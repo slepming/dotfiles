@@ -6,8 +6,8 @@ cursor {
 
 blur {
     // off
-    passes 3
-    offset 1
-    noise 0.02
+    passes 4
+    offset 1.1
+    noise 0.04
     saturation 0.0
 }

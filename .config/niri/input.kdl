@@ -11,13 +11,15 @@ input {
             layout "us,ru"
             options "grp:caps_toggle"
 
+	    //variant "latin"
+
             // If this section is empty, niri will fetch xkb settings
             // from org.freedesktop.locale1. You can control these using
             // localectl set-x11-keymap.
         }
 
         // Enable numlock on startup, omitting this setting disables it.
-        numlock
+        //numlock
     }
 
     // Next sections include libinput settings.

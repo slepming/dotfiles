@@ -67,6 +67,7 @@ layout {
     //
     // Alternatively, you can override it with a window rule called
     // `draw-border-with-background`.
+    fullscreen-backdrop-color "transparent"
 
 }
 
